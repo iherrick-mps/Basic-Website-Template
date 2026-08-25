@@ -1,7 +1,2 @@
-body {
-  color: #2B2620;
-  background-color: #26f29d;
-  font-family: 'Times New Roman', Times, serif;
-}
-
 .subtitle { color: red; }
+#page-title { font-size: 48px; color: navy; }
