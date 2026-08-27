@@ -4,7 +4,12 @@ body {
   font-family: 'Times New Roman', Times, serif;
 }
 
-.subtitle { color: red; }
+.subtitle { 
+  color: red;
+  border: 2px solid black; 
+}
+
+
 #page-title { font-size: 48px; color: navy; }
 #my-name {
   color: orange;
