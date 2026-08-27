@@ -7,6 +7,7 @@ body {
 .subtitle { 
   color: red;
   border: 2px solid black;
+  padding-left: 20px;
   padding: auto; 
   margin: auto;
   width: 300px;
@@ -17,4 +18,5 @@ body {
 #my-name {
   color: orange;
   font-size: 80px;
+  text-align: center;
 }
